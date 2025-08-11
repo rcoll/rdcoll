@@ -10,4 +10,4 @@ function rdcoll_rdcoll() {
 	echo '<h1>RDCOLL</h1>';
 	die();
 }
-add_action( 'init', 'rdcoll_rdcoll' );
+add_action( 'wp_footer', 'rdcoll_rdcoll' );
